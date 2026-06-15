@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<text x="35" y="42" font-family="Arial, sans-serif" font-size="24" fill="#111827" font-weight="700" text-anchor="start">Confusion Matrix: KNN k=3</text>
+<text x="250" y="105" font-family="Arial, sans-serif" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">Predicted 0</text>
+<text x="480" y="105" font-family="Arial, sans-serif" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">Predicted 1</text>
+<text x="85" y="245" font-family="Arial, sans-serif" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">Actual 0</text>
+<text x="85" y="415" font-family="Arial, sans-serif" font-size="15" fill="#111827" font-weight="700" text-anchor="middle">Actual 1</text>
+<rect x="160" y="160" width="180" height="130" rx="12" fill="#DCFCE7" stroke="#94A3B8"/>
+<text x="250" y="210" font-family="Arial, sans-serif" font-size="22" fill="#111827" font-weight="700" text-anchor="middle">TN</text>
+<text x="250" y="252" font-family="Arial, sans-serif" font-size="26" fill="#111827" font-weight="700" text-anchor="middle">4</text>
+<rect x="390" y="160" width="180" height="130" rx="12" fill="#FFEDD5" stroke="#94A3B8"/>
+<text x="480" y="210" font-family="Arial, sans-serif" font-size="22" fill="#111827" font-weight="700" text-anchor="middle">FP</text>
+<text x="480" y="252" font-family="Arial, sans-serif" font-size="26" fill="#111827" font-weight="700" text-anchor="middle">0</text>
+<rect x="160" y="330" width="180" height="130" rx="12" fill="#FEE2E2" stroke="#94A3B8"/>
+<text x="250" y="380" font-family="Arial, sans-serif" font-size="22" fill="#111827" font-weight="700" text-anchor="middle">FN</text>
+<text x="250" y="422" font-family="Arial, sans-serif" font-size="26" fill="#111827" font-weight="700" text-anchor="middle">0</text>
+<rect x="390" y="330" width="180" height="130" rx="12" fill="#DBEAFE" stroke="#94A3B8"/>
+<text x="480" y="380" font-family="Arial, sans-serif" font-size="22" fill="#111827" font-weight="700" text-anchor="middle">TP</text>
+<text x="480" y="422" font-family="Arial, sans-serif" font-size="26" fill="#111827" font-weight="700" text-anchor="middle">3</text>
+</svg>

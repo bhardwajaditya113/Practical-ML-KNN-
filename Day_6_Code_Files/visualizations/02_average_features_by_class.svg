@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<rect width="100%" height="100%" fill="#F8FAFC"/>
+<text x="35" y="42" font-family="Arial, sans-serif" font-size="24" fill="#111827" font-weight="700" text-anchor="start">Average Features by Support Class</text>
+<text x="720" y="42" font-family="Arial, sans-serif" font-size="14" fill="#2563EB" font-weight="700" text-anchor="start">No support</text>
+<rect x="690" y="29" width="18" height="18" fill="#2563EB" rx="3"/>
+<text x="720" y="68" font-family="Arial, sans-serif" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">Needs support</text>
+<rect x="690" y="55" width="18" height="18" fill="#DC2626" rx="3"/>
+<line x1="105" y1="420" x2="865" y2="420" stroke="#CBD5E1"/>
+<line x1="105" y1="90" x2="105" y2="420" stroke="#CBD5E1"/>
+<rect x="146.7" y="396.2" width="80" height="23.8" rx="8" fill="#2563EB"/>
+<text x="186.66666666666669" y="388.24345549738223" font-family="Arial, sans-serif" font-size="12" fill="#111827" font-weight="700" text-anchor="middle">6.1</text>
+<rect x="236.7" y="411.1" width="80" height="8.9" rx="8" fill="#DC2626"/>
+<text x="276.6666666666667" y="403.0912958115183" font-family="Arial, sans-serif" font-size="12" fill="#111827" font-weight="700" text-anchor="middle">2.3</text>
+<text x="231.66666666666669" y="454" font-family="Arial, sans-serif" font-size="14" fill="#334155" font-weight="400" text-anchor="middle">hours</text>
+<rect x="400.0" y="90.0" width="80" height="330.0" rx="8" fill="#2563EB"/>
+<text x="440.00000000000006" y="82.0" font-family="Arial, sans-serif" font-size="12" fill="#111827" font-weight="700" text-anchor="middle">84.9</text>
+<rect x="490.0" y="171.5" width="80" height="248.5" rx="8" fill="#DC2626"/>
+<text x="530.0" y="163.52814136125653" font-family="Arial, sans-serif" font-size="12" fill="#111827" font-weight="700" text-anchor="middle">63.9</text>
+<text x="485.00000000000006" y="454" font-family="Arial, sans-serif" font-size="14" fill="#334155" font-weight="400" text-anchor="middle">attendance</text>
+<rect x="653.3" y="124.1" width="80" height="295.9" rx="8" fill="#2563EB"/>
+<text x="693.3333333333334" y="116.12303664921467" font-family="Arial, sans-serif" font-size="12" fill="#111827" font-weight="700" text-anchor="middle">76.1</text>
+<rect x="743.3" y="228.2" width="80" height="191.8" rx="8" fill="#DC2626"/>
+<text x="783.3333333333334" y="220.2198952879581" font-family="Arial, sans-serif" font-size="12" fill="#111827" font-weight="700" text-anchor="middle">49.3</text>
+<text x="738.3333333333334" y="454" font-family="Arial, sans-serif" font-size="14" fill="#334155" font-weight="400" text-anchor="middle">project</text>
+</svg>
